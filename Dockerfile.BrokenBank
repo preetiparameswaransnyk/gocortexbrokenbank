@@ -30,7 +30,7 @@
 # ==============================================================================
 
 # Using latest tag without version pinning (unpredictable builds)
-FROM ubuntu:latest
+FROM ubuntu:26.10
 RUN echo "ERROR: Dockerfile.BrokenBank is for IaC scanning only. Do not build." && exit 1
 
 # Using deprecated MAINTAINER instruction instead of LABEL
